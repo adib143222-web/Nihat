@@ -1,0 +1,35 @@
+function handleYes() {
+            const container = document.getElementById('mainContainer');
+            // স্ক্রিনটি ক্লিয়ার করে আপনার স্পেশাল মেসেজ দেখানো হচ্ছে
+            container.style.transition = "all 0.5s ease";
+            container.innerHTML = `
+                <div style="animation: fadeIn 1.5s ease-in-out;">
+                    <h1 style="font-size: 32px;">I knew it, Nahin✨ ❤️</h1>
+                    <div class="media-box">
+                        <video autoplay loop playsinline>
+                            <source src="kiss.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div style="background: rgba(255, 77, 109, 0.1); padding: 15px; border-radius: 20px; border: 1px dashed #ff4d6d;">
+                        <p class="footer-msg" style="margin: 0; font-size: 28px;">Happy Valentine's Day, My Love! 🌹</p>
+                        <hr style="border: 0; border-top: 1px solid #ff80ab; margin: 15px 0;">
+                        <p style="font-family: 'Dancing Script', cursive; font-size: 24px; color: #ad1457; font-weight: bold;">
+                            Take love from Nihat❤️
+                        </p>
+                    </div>
+                </div>
+            `;
+            
+            // হার্ট রেইন এনিমেশন
+            for (let i = 0; i < 100; i++) {
+                const heart = document.createElement('div');
+                heart.innerHTML = '❤️';
+                heart.style.position = 'fixed';
+                heart.style.left = Math.random() * 100 + 'vw';
+                heart.style.top = '-20px';
+                heart.style.fontSize = (Math.random() * 20 + 15) + 'px';
+                heart.style.animation = `float ${Math.random() * 3 + 2}s linear forwards`;
+                heart.style.zIndex = '1000';
+                document.body.appendChild(heart);
+            }
+        }
